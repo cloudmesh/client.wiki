@@ -1,13 +1,1 @@
-# Test
-
-Test the wiki page
-
-> quote
-
-* abc
-* def
-
----
-    code
-    code
----
+[Priority list](https://github.com/cloudmesh/client/wiki/Client-Issue-Priority)
