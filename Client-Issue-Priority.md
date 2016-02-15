@@ -1,4 +1,5 @@
-* Mangirish	pending	[#155](../issues/155)	fix nosetest for tests_vm.py (related also to next task)
+|Mangirish |pending |[#155](../issues/155)|	fix nosetest for tests_vm.py (related also to next task)|
+
 * Mangirish	pending	#155	vm delete
 * Mangirish	pending	#156	vm rename
 * Mangirish	pending	#144	Fix Test Scripts for VM commands
