@@ -1,3 +1,5 @@
+|          |        |                     |                                                             |
+|----------|--------|---------------------|-------------------------------------------------------------|
 |Mangirish |pending |[#155](../issues/155)|	fix nosetest for tests_vm.py (related also to next task)|
 
 * Mangirish	pending	#155	vm delete
