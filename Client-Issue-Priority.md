@@ -1,12 +1,13 @@
-|          |        |                     |                                                             |
-|----------|--------|---------------------|-------------------------------------------------------------|
-|Mangirish |pending |[#155](../issues/155)|	fix nosetest for tests_vm.py (related also to next task)|
+| Who      | Status |Issues               | What                                                        |
+|:----------|:--------|:---------------------|:------------------------------------------------------------|
+| Mangirish | pending |[#155](../issues/155) |	fix nosetest for tests_vm.py (related also to next task)   |
+| Mangirish | pending | #155	             | vm delete                                                   |
+| Mangirish | pending |	#156	             | vm rename                                                   |
+| Mangirish | pending | #144	             | Fix Test Scripts for VM commands                            |
+| Mangirish | pending |	#144	             | Fix Test Scripts for Cluster commands                       |
+| Mangirish | pending |                      |	Fix Keys TODO - gregor forgot exactly what this was about, |
+|           |         |                      | can you remind me, key already uploaded, ...                |
 
-* Mangirish	pending	#155	vm delete
-* Mangirish	pending	#156	vm rename
-* Mangirish	pending	#144	Fix Test Scripts for VM commands
-* Mangirish	pending	#144	Fix Test Scripts for Cluster commands
-* Mangirish	pending		Fix Keys TODO    - gregor forgot exactly what this was about, can you remind me, key already uploaded, ...
 * Gourav	pending		scripts: sync script example does not work
 * Mangirish	pending	#157	Implement vm --wait -- timeout
 * Gourav	pending	153	sec groups could have the same name, implement rename and deal better with this issue
