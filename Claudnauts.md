@@ -1,3 +1,14 @@
+Ansible Repositories
+=====================
+
+hadoop: https://github.com/cloudmesh/ansible-hadoop
+mesos: https://github.com/cloudmesh/ansible-mesos
+cloudmesh: https://github.com/cloudmesh/ansible
+https://github.com/cloudmesh/ansible-mongodb
+
+
+Old links
+----------
 https://github.com/futuresystems-cloudnauts
 
 Repos:
